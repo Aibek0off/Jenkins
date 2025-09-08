@@ -1,0 +1,1 @@
+{"uuid":"30cc278a-57d6-47f8-9e10-d655fcbb2533","name":"tests.TextBoxTest.openPage","children":["abc8ca7c-a974-4735-a0b1-db77aa68cc6a"],"description":"","befores":[{"name":"openPage","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1757318068807,"stop":1757318074259}],"afters":[],"start":1757318068806,"stop":1757318074259}
