@@ -10,16 +10,17 @@ import static com.codeborne.selenide.Condition.*;
 public class TextBoxTest extends BaseTest{
     private final TextBoxPage textBoxPage = new TextBoxPage();
 
-    @BeforeMethod(description = "open page")
-    public void openPage() {
-        textBoxPage.openPage();
-    }
+//    @BeforeMethod(description = "open page")
+//    public void openPage() {
+//        textBoxPage.openPage();
+//    }
 
     @Description
     @Test(description = "test")
     public void fillFormTest() {
         Allure.step("input text", () -> {
-            textBoxPage.typeUserName("Aibek")
+            textBoxPage.openPage()
+                    .typeUserName("Aibek")
                     .typeUserEmail("aibek0off@gmail.com")
                     .typeCurrentAddress("Bishkek")
                     .typePermanentAddress("Kyrgyzstan")
