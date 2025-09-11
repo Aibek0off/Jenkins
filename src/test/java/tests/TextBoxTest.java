@@ -7,7 +7,7 @@ import org.testng.annotations.*;
 import pages.TextBoxPage;
 import static com.codeborne.selenide.Condition.*;
 
-public class TextBoxTest {
+public class TextBoxTest extends BaseTest{
     private final TextBoxPage textBoxPage = new TextBoxPage();
 
     @BeforeMethod(description = "open page")
